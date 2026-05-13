@@ -29,11 +29,7 @@
 
 ### 📊 GitHub & Coding Stats
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=himanshukumar29&amp;show_icons=true&amp;theme=radical&amp;cache_seconds=86400" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=himanshukumar29&amp;layout=compact&amp;theme=radical&amp;cache_seconds=86400" height="150" alt="Top Langs" />
-</div>
-<br/>
+
 <div align="center">
   <!-- LeetCode Stats -->
   <img src="https://leetcard.jacoblin.cool/kumarhiman29?theme=dark&amp;font=Inter&amp;ext=activity" alt="LeetCode Stats"/>
