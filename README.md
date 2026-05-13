@@ -30,13 +30,19 @@
 ### 📊 GitHub & Coding Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=himanshukumar29&amp;show_icons=true&amp;theme=radical" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanshukumar29&amp;layout=compact&amp;theme=radical" height="150" alt="Top Langs" />
+  <img src="https://github-readme-stats.vercel.app/api?username=himanshukumar29&amp;show_icons=true&amp;theme=radical&amp;cache_seconds=86400" height="150" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=himanshukumar29&amp;layout=compact&amp;theme=radical&amp;cache_seconds=86400" height="150" alt="Top Langs" />
 </div>
 <br/>
 <div align="center">
   <!-- LeetCode Stats -->
   <img src="https://leetcard.jacoblin.cool/kumarhiman29?theme=dark&amp;font=Inter&amp;ext=activity" alt="LeetCode Stats"/>
+  <img src="https://codeforces-readme-stats.vercel.app/api/card?username=kumarhiman8635&amp;theme=radical" alt="Codeforces Stats" />
+</div>
+<br/>
+<div align="center">
+  <img src="https://img.shields.io/badge/CodeChef-1639_(Blue)-blue?logo=codechef&amp;style=for-the-badge" alt="CodeChef Rating" />
+  <img src="https://img.shields.io/badge/Problems_Solved-110%2B-success?logo=codechef&amp;style=for-the-badge" alt="CodeChef Solved" />
 </div>
 
 ---
